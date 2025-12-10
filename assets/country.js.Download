@@ -1,0 +1,1 @@
+(function () { /*SA Saudi Arabia*/	var country = {'code':'sa','id':41,'defaultLanguage':'ar'};	if (!window.evidon) window.evidon = {};	if (window.evidon.notice) {window.evidon.notice.setLocation(country);}	window.evidon.location = country;})(); 
